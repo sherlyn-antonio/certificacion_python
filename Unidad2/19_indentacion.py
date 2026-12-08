@@ -1,0 +1,8 @@
+## sherly antonio garcia
+def mostrar_positivos(numeros):
+    for numero in numeros:
+        if numero>0:
+            print(numero)
+    print("Revicion terminada")
+#Recuerda que la funcion se llama fuera de su definicion
+mostrar_positivos([-2,-3,3,4,5])
